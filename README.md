@@ -187,6 +187,7 @@ This Repo contains all my LeetCode solutions..
 | [1045-customers-who-bought-all-products](https://github.com/VishnuVardhan34/LeetCode/tree/master/1045-customers-who-bought-all-products) |
 | [1084-sales-analysis-iii](https://github.com/VishnuVardhan34/LeetCode/tree/master/1084-sales-analysis-iii) |
 | [1179-reformat-department-table](https://github.com/VishnuVardhan34/LeetCode/tree/master/1179-reformat-department-table) |
+| [1211-queries-quality-and-percentage](https://github.com/VishnuVardhan34/LeetCode/tree/master/1211-queries-quality-and-percentage) |
 | [1280-students-and-examinations](https://github.com/VishnuVardhan34/LeetCode/tree/master/1280-students-and-examinations) |
 | [1757-recyclable-and-low-fat-products](https://github.com/VishnuVardhan34/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 ## Sorting
