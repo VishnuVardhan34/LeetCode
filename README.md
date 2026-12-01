@@ -192,6 +192,7 @@ This Repo contains all my LeetCode solutions..
 | [1280-students-and-examinations](https://github.com/VishnuVardhan34/LeetCode/tree/master/1280-students-and-examinations) |
 | [1407-top-travellers](https://github.com/VishnuVardhan34/LeetCode/tree/master/1407-top-travellers) |
 | [1517-find-users-with-valid-e-mails](https://github.com/VishnuVardhan34/LeetCode/tree/master/1517-find-users-with-valid-e-mails) |
+| [1527-patients-with-a-condition](https://github.com/VishnuVardhan34/LeetCode/tree/master/1527-patients-with-a-condition) |
 | [1757-recyclable-and-low-fat-products](https://github.com/VishnuVardhan34/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 ## Sorting
 |  |
